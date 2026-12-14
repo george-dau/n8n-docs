@@ -47,8 +47,7 @@
           {
             "group": "Operations",
             "pages": [
-              "operations/world-model",
-              "operations/findings"
+              "operations/world-model"
             ]
           },
           {
